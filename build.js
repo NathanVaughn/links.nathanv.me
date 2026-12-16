@@ -12,7 +12,7 @@ if (process.env.CF_PAGES_BRANCH === "main") {
 }
 
 console.log(`Using base url "${base_url}"`);
-cmd = spawn.sync(
+cmd = spawn.spawnSync(
   "npx",
   [
     "hugo",
